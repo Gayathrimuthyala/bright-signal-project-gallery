@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Portfolio copy (skills, projects, goals) lives in `src/lib/portfolio-data.ts`; the page in `src/routes/index.tsx` only renders it. Why: content edits stay in one place.
+- Single dark theme defined on `:root` in `src/styles.css`; no light variant. Why: the design is dark-only.
